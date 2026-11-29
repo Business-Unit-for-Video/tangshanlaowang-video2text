@@ -3,11 +3,11 @@
   "channel_url": "https://www.youtube.com/@tangshanlaowang",
   "repository": "Business-Unit-for-Video/tangshanlaowang-video2text",
   "destination": "tangshanlaowang",
-  "generated_at": "2026-11-29 09:51:45",
+  "generated_at": "2026-11-29 09:59:28",
   "counts": {
     "completed": 16,
-    "pending": 212,
-    "failed": 47,
+    "pending": 211,
+    "failed": 48,
     "partial": 0
   },
   "items": [
@@ -903,7 +903,7 @@
       "playlist_title": null,
       "playlist_index": null,
       "availability": null,
-      "transcript_status": "pending",
+      "transcript_status": "failed",
       "plain_url": null,
       "timestamps_url": null
     },

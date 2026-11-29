@@ -2,7 +2,7 @@
 
 来源：[YouTube 频道](https://www.youtube.com/@tangshanlaowang)。
 
-共 275 条：已转写 16，待转写 212，失败待处理 47，文件不完整 0。
+共 275 条：已转写 16，待转写 211，失败待处理 48，文件不完整 0。
 
 标题和播放列表分类取自 YouTube 视频清单；只有实际生成的文本才显示文档链接。
 
@@ -71,7 +71,7 @@
 | [美国大选与经济博弈【汤山老王】](https://www.youtube.com/watch?v=BL3Q9CoqgXs) | 未分类 | 14:33 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_BL3Q9CoqgXs.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_BL3Q9CoqgXs.txt) |
 | [中国股市的根本问题【汤山老王】](https://www.youtube.com/watch?v=iL1QMA9pjpA) | 未分类 | 13:30 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_iL1QMA9pjpA.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_iL1QMA9pjpA.txt) |
 | [中国这次的牛市，像极了1999年！【汤山老王】](https://www.youtube.com/watch?v=HtG7feEOc30) | 未分类 | 15:14 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_HtG7feEOc30.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_HtG7feEOc30.txt) |
-| [降息？八月十六卖月饼——太迟了【汤山老王】](https://www.youtube.com/watch?v=Fhd8_t2tYDg) | 未分类 | 13:54 | 待转写 | — | — |
+| [降息？八月十六卖月饼——太迟了【汤山老王】](https://www.youtube.com/watch?v=Fhd8_t2tYDg) | 未分类 | 13:54 | 失败待处理 | — | — |
 | [都到了要“砸锅卖铁”的地步了？【汤山老王】](https://www.youtube.com/watch?v=p9QAr_fwIok) | 未分类 | 14:38 | 待转写 | — | — |
 | [极致内卷之下，拼多多挥刀自宫，“中国首富”是无法承受之重【汤山老王】](https://www.youtube.com/watch?v=t2EZQn7HPFo) | 未分类 | 13:04 | 待转写 | — | — |
 | [一房毁三代，高层住宅，没有未来【汤山老王】](https://www.youtube.com/watch?v=7GAIcgdKUiY) | 未分类 | 13:33 | 待转写 | — | — |
