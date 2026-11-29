@@ -2,7 +2,7 @@
 
 来源：[YouTube 频道](https://www.youtube.com/@tangshanlaowang)。
 
-共 275 条：已转写 6，待转写 222，失败待处理 47，文件不完整 0。
+共 275 条：已转写 7，待转写 221，失败待处理 47，文件不完整 0。
 
 标题和播放列表分类取自 YouTube 视频清单；只有实际生成的文本才显示文档链接。
 
@@ -61,7 +61,7 @@
 | [美乌总统吵架，演员的巅峰演技和无奈反击【汤山老王】](https://www.youtube.com/watch?v=8Xi5Pl-IKG0) | 未分类 | 17:32 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_8Xi5Pl-IKG0.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_8Xi5Pl-IKG0.txt) |
 | [房地产，救还是不救？【汤山老王】](https://www.youtube.com/watch?v=nATSgZZzzJI) | 未分类 | 15:28 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_nATSgZZzzJI.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_nATSgZZzzJI.txt) |
 | [大国崛起和小民尊严【汤山老王】](https://www.youtube.com/watch?v=EvbG7x5VL2c) | 未分类 | 10:12 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_EvbG7x5VL2c.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_EvbG7x5VL2c.txt) |
-| [美国版“商鞅变法”【汤山老王】](https://www.youtube.com/watch?v=51T0IeueXpc) | 未分类 | 14:50 | 待转写 | — | — |
+| [美国版“商鞅变法”【汤山老王】](https://www.youtube.com/watch?v=51T0IeueXpc) | 未分类 | 14:50 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_51T0IeueXpc.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_51T0IeueXpc.txt) |
 | [化债和中国经济的命运【汤山老王】](https://www.youtube.com/watch?v=nTAQBk00zM0) | 未分类 | 16:04 | 待转写 | — | — |
 | [全球化究竟是谁的红利？【汤山老王】](https://www.youtube.com/watch?v=OpiIGjLNNd0) | 未分类 | 16:34 | 待转写 | — | — |
 | [金融战进入下半场【汤山老王】](https://www.youtube.com/watch?v=yrS1rwOmwFA) | 未分类 | 13:14 | 待转写 | — | — |
