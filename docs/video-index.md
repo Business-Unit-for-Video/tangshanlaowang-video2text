@@ -2,7 +2,7 @@
 
 来源：[YouTube 频道](https://www.youtube.com/@tangshanlaowang)。
 
-共 275 条：已转写 11，待转写 217，失败待处理 47，文件不完整 0。
+共 275 条：已转写 12，待转写 216，失败待处理 47，文件不完整 0。
 
 标题和播放列表分类取自 YouTube 视频清单；只有实际生成的文本才显示文档链接。
 
@@ -66,7 +66,7 @@
 | [全球化究竟是谁的红利？【汤山老王】](https://www.youtube.com/watch?v=OpiIGjLNNd0) | 未分类 | 16:34 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_OpiIGjLNNd0.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_OpiIGjLNNd0.txt) |
 | [金融战进入下半场【汤山老王】](https://www.youtube.com/watch?v=yrS1rwOmwFA) | 未分类 | 13:14 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_yrS1rwOmwFA.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_yrS1rwOmwFA.txt) |
 | [2025年放水不假，但水能否流向你才是关键【汤山老王】](https://www.youtube.com/watch?v=DLSoZa8VZbw) | 未分类 | 17:33 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_DLSoZa8VZbw.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_DLSoZa8VZbw.txt) |
-| [美元暴涨，背后是保守派和老钱们的死斗【汤山老王】](https://www.youtube.com/watch?v=7KJWjFJkflY) | 未分类 | 16:59 | 待转写 | — | — |
+| [美元暴涨，背后是保守派和老钱们的死斗【汤山老王】](https://www.youtube.com/watch?v=7KJWjFJkflY) | 未分类 | 16:59 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_7KJWjFJkflY.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_7KJWjFJkflY.txt) |
 | [如果房价再跌25%，后果不堪设想！【汤山老王】](https://www.youtube.com/watch?v=FINX6YoFTEg) | 未分类 | 14:20 | 待转写 | — | — |
 | [美国大选与经济博弈【汤山老王】](https://www.youtube.com/watch?v=BL3Q9CoqgXs) | 未分类 | 14:33 | 待转写 | — | — |
 | [中国股市的根本问题【汤山老王】](https://www.youtube.com/watch?v=iL1QMA9pjpA) | 未分类 | 13:30 | 待转写 | — | — |
