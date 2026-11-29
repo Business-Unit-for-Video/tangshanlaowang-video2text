@@ -2,7 +2,7 @@
 
 来源：[YouTube 频道](https://www.youtube.com/@tangshanlaowang)。
 
-共 275 条：已转写 2，待转写 226，失败待处理 47，文件不完整 0。
+共 275 条：已转写 3，待转写 225，失败待处理 47，文件不完整 0。
 
 标题和播放列表分类取自 YouTube 视频清单；只有实际生成的文本才显示文档链接。
 
@@ -57,7 +57,7 @@
 | [世界级的经济动荡，就在眼前【汤山老王】](https://www.youtube.com/watch?v=jm7P4nuouDI) | 未分类 | 15:13 | 失败待处理 | — | — |
 | [李嘉诚卖港口事件的遗憾【汤山老王】](https://www.youtube.com/watch?v=fFoLUbHjico) | 未分类 | 13:48 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_fFoLUbHjico.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_fFoLUbHjico.txt) |
 | [央地的千年博弈【汤山老王】](https://www.youtube.com/watch?v=emlxTExdAoE) | 未分类 | 15:06 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_emlxTExdAoE.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_emlxTExdAoE.txt) |
-| [关税陷阱：一部被遗忘的战争经济学【汤山老王】](https://www.youtube.com/watch?v=Qbt6aaK9Rlg) | 未分类 | 15:05 | 待转写 | — | — |
+| [关税陷阱：一部被遗忘的战争经济学【汤山老王】](https://www.youtube.com/watch?v=Qbt6aaK9Rlg) | 未分类 | 15:05 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_Qbt6aaK9Rlg.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_Qbt6aaK9Rlg.txt) |
 | [美乌总统吵架，演员的巅峰演技和无奈反击【汤山老王】](https://www.youtube.com/watch?v=8Xi5Pl-IKG0) | 未分类 | 17:32 | 待转写 | — | — |
 | [房地产，救还是不救？【汤山老王】](https://www.youtube.com/watch?v=nATSgZZzzJI) | 未分类 | 15:28 | 待转写 | — | — |
 | [大国崛起和小民尊严【汤山老王】](https://www.youtube.com/watch?v=EvbG7x5VL2c) | 未分类 | 10:12 | 待转写 | — | — |
