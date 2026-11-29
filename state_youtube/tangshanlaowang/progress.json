@@ -1,15 +1,15 @@
 {
-  "status": "finished_with_errors",
-  "note": "CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '--match-filter', 'availability = public & !is_live & !is_upcoming', '--socket-timeout', '30', '--retries', '2', '--fragment-retries', '2', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/tangshanlaowang/jm7P4nuouDI.%(ext)s', 'https://www.youtube.com/watch?v=jm7P4nuouDI'])",
+  "status": "done_one",
+  "note": "one video processed, more pending",
   "destination": "tangshanlaowang",
   "channel_url": "https://www.youtube.com/@tangshanlaowang",
   "include_members": false,
   "queue_total": 275,
-  "queue_index": 47,
-  "updated_at": 1795885923,
-  "updated_at_readable": "2026-11-28 17:12:03",
-  "current_video_id": "jm7P4nuouDI",
-  "current_title": "世界级的经济动荡，就在眼前【汤山老王】",
-  "current_url": "https://www.youtube.com/watch?v=jm7P4nuouDI",
+  "queue_index": 48,
+  "updated_at": 1795927820,
+  "updated_at_readable": "2026-11-29 04:50:20",
+  "current_video_id": "fFoLUbHjico",
+  "current_title": "李嘉诚卖港口事件的遗憾【汤山老王】",
+  "current_url": "https://www.youtube.com/watch?v=fFoLUbHjico",
   "current_tab": "videos"
 }
