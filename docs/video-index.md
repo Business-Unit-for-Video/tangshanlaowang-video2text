@@ -2,7 +2,7 @@
 
 来源：[YouTube 频道](https://www.youtube.com/@tangshanlaowang)。
 
-共 275 条：已转写 20，待转写 206，失败待处理 49，文件不完整 0。
+共 275 条：已转写 21，待转写 205，失败待处理 49，文件不完整 0。
 
 标题和播放列表分类取自 YouTube 视频清单；只有实际生成的文本才显示文档链接。
 
@@ -77,7 +77,7 @@
 | [一房毁三代，高层住宅，没有未来【汤山老王】](https://www.youtube.com/watch?v=7GAIcgdKUiY) | 未分类 | 13:33 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_7GAIcgdKUiY.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_7GAIcgdKUiY.txt) |
 | [消费的沉默震耳欲聋，国债的高亢暗流涌动【汤山老王】](https://www.youtube.com/watch?v=HIFzZ6Ji6KM) | 未分类 | 13:28 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_HIFzZ6Ji6KM.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_HIFzZ6Ji6KM.txt) |
 | [全球金融大动荡，日本加息背刺美国，中国躺赢？【汤山老王】](https://www.youtube.com/watch?v=lLSkbZ3-EOs) | 未分类 | 14:12 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_lLSkbZ3-EOs.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_lLSkbZ3-EOs.txt) |
-| [以人为本的新型城镇化，现实的必然选择【汤山老王】](https://www.youtube.com/watch?v=ZaQyk_Y2dis) | 未分类 | 16:07 | 待转写 | — | — |
+| [以人为本的新型城镇化，现实的必然选择【汤山老王】](https://www.youtube.com/watch?v=ZaQyk_Y2dis) | 未分类 | 16:07 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_ZaQyk_Y2dis.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_ZaQyk_Y2dis.txt) |
 | [农村土地流转，不是这个流转法！【汤山老王】](https://www.youtube.com/watch?v=EheRe7t0yOY) | 未分类 | 15:01 | 待转写 | — | — |
 | [百万漕工衣食所系？归根结底还是分配问题【汤山老王】](https://www.youtube.com/watch?v=SfP3xrH8vxU) | 未分类 | 14:43 | 待转写 | — | — |
 | [产业转移，我们输不起【汤山老王】](https://www.youtube.com/watch?v=FPhD6eueu3k) | 未分类 | 13:24 | 待转写 | — | — |
