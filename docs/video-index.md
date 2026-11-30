@@ -2,7 +2,7 @@
 
 来源：[YouTube 频道](https://www.youtube.com/@tangshanlaowang)。
 
-共 275 条：已转写 25，待转写 201，失败待处理 49，文件不完整 0。
+共 275 条：已转写 26，待转写 200，失败待处理 49，文件不完整 0。
 
 标题和播放列表分类取自 YouTube 视频清单；只有实际生成的文本才显示文档链接。
 
@@ -82,7 +82,7 @@
 | [百万漕工衣食所系？归根结底还是分配问题【汤山老王】](https://www.youtube.com/watch?v=SfP3xrH8vxU) | 未分类 | 14:43 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_SfP3xrH8vxU.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_SfP3xrH8vxU.txt) |
 | [产业转移，我们输不起【汤山老王】](https://www.youtube.com/watch?v=FPhD6eueu3k) | 未分类 | 13:24 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_FPhD6eueu3k.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_FPhD6eueu3k.txt) |
 | [中国式教育，不改革不行了【汤山老王】](https://www.youtube.com/watch?v=e4e0C1p-eIk) | 未分类 | 14:15 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_e4e0C1p-eIk.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_e4e0C1p-eIk.txt) |
-| [缓解失业，刻不容缓【汤山老王】](https://www.youtube.com/watch?v=6CRjOHofwaM) | 未分类 | 17:18 | 待转写 | — | — |
+| [缓解失业，刻不容缓【汤山老王】](https://www.youtube.com/watch?v=6CRjOHofwaM) | 未分类 | 17:18 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_6CRjOHofwaM.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_6CRjOHofwaM.txt) |
 | [“刺激楼市”只是眼前的苟且，“制造业强国”才是诗和远方【汤山老王】](https://www.youtube.com/watch?v=zXwr6J3f5tQ) | 未分类 | 13:54 | 待转写 | — | — |
 | [用更大的债务解决债务问题，中国楼市的未来【汤山老王】](https://www.youtube.com/watch?v=H5AL6XBnRAM) | 未分类 | 13:31 | 待转写 | — | — |
 | [取消公摊，众望所归，对楼市有什么影响？【汤山老王】](https://www.youtube.com/watch?v=wW_Kip4BGXs) | 未分类 | 12:52 | 待转写 | — | — |
