@@ -2,7 +2,7 @@
 
 来源：[YouTube 频道](https://www.youtube.com/@tangshanlaowang)。
 
-共 275 条：已转写 32，待转写 194，失败待处理 49，文件不完整 0。
+共 275 条：已转写 33，待转写 193，失败待处理 49，文件不完整 0。
 
 标题和播放列表分类取自 YouTube 视频清单；只有实际生成的文本才显示文档链接。
 
@@ -89,7 +89,7 @@
 | [亚洲货币贬值潮，中美金融大决战【汤山老王】](https://www.youtube.com/watch?v=tV7u_0OvK18) | 未分类 | 13:48 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_tV7u_0OvK18.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_tV7u_0OvK18.txt) |
 | [铁饭碗再铁，它也只是一个碗【汤山老王】](https://www.youtube.com/watch?v=4kh8Vt7VYcI) | 未分类 | 11:45 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_4kh8Vt7VYcI.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_4kh8Vt7VYcI.txt) |
 | [平安信托踩雷，给我们的警示【汤山老王】](https://www.youtube.com/watch?v=fqNbiNJS20Y) | 未分类 | 14:11 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_fqNbiNJS20Y.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_fqNbiNJS20Y.txt) |
-| [GDP一直在增长，为什么钱却这么难挣？【汤山老王】](https://www.youtube.com/watch?v=Mo6onSNI3yg) | 未分类 | 14:26 | 待转写 | — | — |
+| [GDP一直在增长，为什么钱却这么难挣？【汤山老王】](https://www.youtube.com/watch?v=Mo6onSNI3yg) | 未分类 | 14:26 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_Mo6onSNI3yg.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_Mo6onSNI3yg.txt) |
 | [万科，从“活下去”到“活不下去”【汤山老王】](https://www.youtube.com/watch?v=lBefUOTAUbw) | 未分类 | 14:36 | 待转写 | — | — |
 | [顶级学区房五折卖不出去，背后是制度和经济的错配【汤山老王】](https://www.youtube.com/watch?v=iLSCgyDNqdw) | 未分类 | 14:31 | 待转写 | — | — |
 | [恒大坐实造假，有人慌了【汤山老王】](https://www.youtube.com/watch?v=4ht_ZUn4T_U) | 未分类 | 14:14 | 待转写 | — | — |
