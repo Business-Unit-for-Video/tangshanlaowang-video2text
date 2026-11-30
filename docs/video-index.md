@@ -2,7 +2,7 @@
 
 来源：[YouTube 频道](https://www.youtube.com/@tangshanlaowang)。
 
-共 275 条：已转写 28，待转写 198，失败待处理 49，文件不完整 0。
+共 275 条：已转写 29，待转写 197，失败待处理 49，文件不完整 0。
 
 标题和播放列表分类取自 YouTube 视频清单；只有实际生成的文本才显示文档链接。
 
@@ -85,7 +85,7 @@
 | [缓解失业，刻不容缓【汤山老王】](https://www.youtube.com/watch?v=6CRjOHofwaM) | 未分类 | 17:18 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_6CRjOHofwaM.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_6CRjOHofwaM.txt) |
 | [“刺激楼市”只是眼前的苟且，“制造业强国”才是诗和远方【汤山老王】](https://www.youtube.com/watch?v=zXwr6J3f5tQ) | 未分类 | 13:54 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_zXwr6J3f5tQ.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_zXwr6J3f5tQ.txt) |
 | [用更大的债务解决债务问题，中国楼市的未来【汤山老王】](https://www.youtube.com/watch?v=H5AL6XBnRAM) | 未分类 | 13:31 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_H5AL6XBnRAM.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_H5AL6XBnRAM.txt) |
-| [取消公摊，众望所归，对楼市有什么影响？【汤山老王】](https://www.youtube.com/watch?v=wW_Kip4BGXs) | 未分类 | 12:52 | 待转写 | — | — |
+| [取消公摊，众望所归，对楼市有什么影响？【汤山老王】](https://www.youtube.com/watch?v=wW_Kip4BGXs) | 未分类 | 12:52 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_wW_Kip4BGXs.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_wW_Kip4BGXs.txt) |
 | [亚洲货币贬值潮，中美金融大决战【汤山老王】](https://www.youtube.com/watch?v=tV7u_0OvK18) | 未分类 | 13:48 | 待转写 | — | — |
 | [铁饭碗再铁，它也只是一个碗【汤山老王】](https://www.youtube.com/watch?v=4kh8Vt7VYcI) | 未分类 | 11:45 | 待转写 | — | — |
 | [平安信托踩雷，给我们的警示【汤山老王】](https://www.youtube.com/watch?v=fqNbiNJS20Y) | 未分类 | 14:11 | 待转写 | — | — |
