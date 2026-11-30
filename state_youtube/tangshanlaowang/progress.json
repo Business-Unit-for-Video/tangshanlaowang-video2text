@@ -1,15 +1,15 @@
 {
-  "status": "finished_with_errors",
-  "note": "CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '--match-filter', 'availability = public & !is_live & !is_upcoming', '--socket-timeout', '30', '--retries', '2', '--fragment-retries', '2', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/tangshanlaowang/p9QAr_fwIok.%(ext)s', 'https://www.youtube.com/watch?v=p9QAr_fwIok'])",
+  "status": "done_one",
+  "note": "one video processed, more pending",
   "destination": "tangshanlaowang",
   "channel_url": "https://www.youtube.com/@tangshanlaowang",
   "include_members": false,
   "queue_total": 275,
-  "queue_index": 65,
-  "updated_at": 1795972262,
-  "updated_at_readable": "2026-11-29 17:11:02",
-  "current_video_id": "p9QAr_fwIok",
-  "current_title": "都到了要“砸锅卖铁”的地步了？【汤山老王】",
-  "current_url": "https://www.youtube.com/watch?v=p9QAr_fwIok",
+  "queue_index": 66,
+  "updated_at": 1796029604,
+  "updated_at_readable": "2026-11-30 09:06:44",
+  "current_video_id": "t2EZQn7HPFo",
+  "current_title": "极致内卷之下，拼多多挥刀自宫，“中国首富”是无法承受之重【汤山老王】",
+  "current_url": "https://www.youtube.com/watch?v=t2EZQn7HPFo",
   "current_tab": "videos"
 }

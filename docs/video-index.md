@@ -2,7 +2,7 @@
 
 来源：[YouTube 频道](https://www.youtube.com/@tangshanlaowang)。
 
-共 275 条：已转写 16，待转写 210，失败待处理 49，文件不完整 0。
+共 275 条：已转写 17，待转写 209，失败待处理 49，文件不完整 0。
 
 标题和播放列表分类取自 YouTube 视频清单；只有实际生成的文本才显示文档链接。
 
@@ -73,7 +73,7 @@
 | [中国这次的牛市，像极了1999年！【汤山老王】](https://www.youtube.com/watch?v=HtG7feEOc30) | 未分类 | 15:14 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_HtG7feEOc30.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_HtG7feEOc30.txt) |
 | [降息？八月十六卖月饼——太迟了【汤山老王】](https://www.youtube.com/watch?v=Fhd8_t2tYDg) | 未分类 | 13:54 | 失败待处理 | — | — |
 | [都到了要“砸锅卖铁”的地步了？【汤山老王】](https://www.youtube.com/watch?v=p9QAr_fwIok) | 未分类 | 14:38 | 失败待处理 | — | — |
-| [极致内卷之下，拼多多挥刀自宫，“中国首富”是无法承受之重【汤山老王】](https://www.youtube.com/watch?v=t2EZQn7HPFo) | 未分类 | 13:04 | 待转写 | — | — |
+| [极致内卷之下，拼多多挥刀自宫，“中国首富”是无法承受之重【汤山老王】](https://www.youtube.com/watch?v=t2EZQn7HPFo) | 未分类 | 13:04 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_t2EZQn7HPFo.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_t2EZQn7HPFo.txt) |
 | [一房毁三代，高层住宅，没有未来【汤山老王】](https://www.youtube.com/watch?v=7GAIcgdKUiY) | 未分类 | 13:33 | 待转写 | — | — |
 | [消费的沉默震耳欲聋，国债的高亢暗流涌动【汤山老王】](https://www.youtube.com/watch?v=HIFzZ6Ji6KM) | 未分类 | 13:28 | 待转写 | — | — |
 | [全球金融大动荡，日本加息背刺美国，中国躺赢？【汤山老王】](https://www.youtube.com/watch?v=lLSkbZ3-EOs) | 未分类 | 14:12 | 待转写 | — | — |
