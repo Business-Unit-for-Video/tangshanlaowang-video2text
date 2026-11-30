@@ -2,7 +2,7 @@
 
 来源：[YouTube 频道](https://www.youtube.com/@tangshanlaowang)。
 
-共 275 条：已转写 23，待转写 203，失败待处理 49，文件不完整 0。
+共 275 条：已转写 24，待转写 202，失败待处理 49，文件不完整 0。
 
 标题和播放列表分类取自 YouTube 视频清单；只有实际生成的文本才显示文档链接。
 
@@ -80,7 +80,7 @@
 | [以人为本的新型城镇化，现实的必然选择【汤山老王】](https://www.youtube.com/watch?v=ZaQyk_Y2dis) | 未分类 | 16:07 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_ZaQyk_Y2dis.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_ZaQyk_Y2dis.txt) |
 | [农村土地流转，不是这个流转法！【汤山老王】](https://www.youtube.com/watch?v=EheRe7t0yOY) | 未分类 | 15:01 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_EheRe7t0yOY.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_EheRe7t0yOY.txt) |
 | [百万漕工衣食所系？归根结底还是分配问题【汤山老王】](https://www.youtube.com/watch?v=SfP3xrH8vxU) | 未分类 | 14:43 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_SfP3xrH8vxU.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_SfP3xrH8vxU.txt) |
-| [产业转移，我们输不起【汤山老王】](https://www.youtube.com/watch?v=FPhD6eueu3k) | 未分类 | 13:24 | 待转写 | — | — |
+| [产业转移，我们输不起【汤山老王】](https://www.youtube.com/watch?v=FPhD6eueu3k) | 未分类 | 13:24 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_FPhD6eueu3k.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_FPhD6eueu3k.txt) |
 | [中国式教育，不改革不行了【汤山老王】](https://www.youtube.com/watch?v=e4e0C1p-eIk) | 未分类 | 14:15 | 待转写 | — | — |
 | [缓解失业，刻不容缓【汤山老王】](https://www.youtube.com/watch?v=6CRjOHofwaM) | 未分类 | 17:18 | 待转写 | — | — |
 | [“刺激楼市”只是眼前的苟且，“制造业强国”才是诗和远方【汤山老王】](https://www.youtube.com/watch?v=zXwr6J3f5tQ) | 未分类 | 13:54 | 待转写 | — | — |
