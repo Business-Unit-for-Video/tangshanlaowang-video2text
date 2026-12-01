@@ -3,10 +3,10 @@
   "channel_url": "https://www.youtube.com/@tangshanlaowang",
   "repository": "Business-Unit-for-Video/tangshanlaowang-video2text",
   "destination": "tangshanlaowang",
-  "generated_at": "2026-12-01 08:52:23",
+  "generated_at": "2026-12-01 08:58:47",
   "counts": {
-    "completed": 47,
-    "pending": 179,
+    "completed": 48,
+    "pending": 178,
     "failed": 49,
     "partial": 0
   },
@@ -1365,9 +1365,9 @@
       "playlist_title": null,
       "playlist_index": null,
       "availability": null,
-      "transcript_status": "pending",
-      "plain_url": null,
-      "timestamps_url": null
+      "transcript_status": "completed",
+      "plain_url": "https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_7X_SwlG8fPE.txt",
+      "timestamps_url": "https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_7X_SwlG8fPE.txt"
     },
     {
       "id": "rtVc3xzk5cg",
