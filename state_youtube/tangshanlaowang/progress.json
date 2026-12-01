@@ -1,15 +1,15 @@
 {
-  "status": "done_one",
-  "note": "one video processed, more pending",
+  "status": "finished_with_errors",
+  "note": "CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '--match-filter', 'availability = public & !is_live & !is_upcoming', '--socket-timeout', '30', '--retries', '2', '--fragment-retries', '2', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/tangshanlaowang/VPR_wzOvzrI.%(ext)s', 'https://www.youtube.com/watch?v=VPR_wzOvzrI'])",
   "destination": "tangshanlaowang",
   "channel_url": "https://www.youtube.com/@tangshanlaowang",
   "include_members": false,
   "queue_total": 275,
-  "queue_index": 103,
-  "updated_at": 1796118552,
-  "updated_at_readable": "2026-12-01 09:49:12",
-  "current_video_id": "yfbM8Hmni3E",
-  "current_title": "2024年“先立后破”，怎么“立”，怎么“破”？【汤山老王】",
-  "current_url": "https://www.youtube.com/watch?v=yfbM8Hmni3E",
+  "queue_index": 104,
+  "updated_at": 1796118699,
+  "updated_at_readable": "2026-12-01 09:51:39",
+  "current_video_id": "VPR_wzOvzrI",
+  "current_title": "千年农业税，血泪消亡史【汤山老王】",
+  "current_url": "https://www.youtube.com/watch?v=VPR_wzOvzrI",
   "current_tab": "videos"
 }
