@@ -2,7 +2,7 @@
 
 来源：[YouTube 频道](https://www.youtube.com/@tangshanlaowang)。
 
-共 275 条：已转写 34，待转写 192，失败待处理 49，文件不完整 0。
+共 275 条：已转写 35，待转写 191，失败待处理 49，文件不完整 0。
 
 标题和播放列表分类取自 YouTube 视频清单；只有实际生成的文本才显示文档链接。
 
@@ -91,7 +91,7 @@
 | [平安信托踩雷，给我们的警示【汤山老王】](https://www.youtube.com/watch?v=fqNbiNJS20Y) | 未分类 | 14:11 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_fqNbiNJS20Y.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_fqNbiNJS20Y.txt) |
 | [GDP一直在增长，为什么钱却这么难挣？【汤山老王】](https://www.youtube.com/watch?v=Mo6onSNI3yg) | 未分类 | 14:26 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_Mo6onSNI3yg.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_Mo6onSNI3yg.txt) |
 | [万科，从“活下去”到“活不下去”【汤山老王】](https://www.youtube.com/watch?v=lBefUOTAUbw) | 未分类 | 14:36 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_lBefUOTAUbw.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_lBefUOTAUbw.txt) |
-| [顶级学区房五折卖不出去，背后是制度和经济的错配【汤山老王】](https://www.youtube.com/watch?v=iLSCgyDNqdw) | 未分类 | 14:31 | 待转写 | — | — |
+| [顶级学区房五折卖不出去，背后是制度和经济的错配【汤山老王】](https://www.youtube.com/watch?v=iLSCgyDNqdw) | 未分类 | 14:31 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_iLSCgyDNqdw.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_iLSCgyDNqdw.txt) |
 | [恒大坐实造假，有人慌了【汤山老王】](https://www.youtube.com/watch?v=4ht_ZUn4T_U) | 未分类 | 14:14 | 待转写 | — | — |
 | [房价为何看起来没跌很多？现在要不要买房？【汤山老王】](https://www.youtube.com/watch?v=TtsnYkofSH0) | 未分类 | 11:30 | 待转写 | — | — |
 | [什么是新质生产力？【汤山老王】](https://www.youtube.com/watch?v=CbyxX1bPoAI) | 未分类 | 18:52 | 待转写 | — | — |
