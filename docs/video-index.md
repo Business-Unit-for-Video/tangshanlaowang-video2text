@@ -2,7 +2,7 @@
 
 来源：[YouTube 频道](https://www.youtube.com/@tangshanlaowang)。
 
-共 275 条：已转写 49，待转写 177，失败待处理 49，文件不完整 0。
+共 275 条：已转写 50，待转写 176，失败待处理 49，文件不完整 0。
 
 标题和播放列表分类取自 YouTube 视频清单；只有实际生成的文本才显示文档链接。
 
@@ -106,7 +106,7 @@
 | [即使全面放开限购，房价也涨不上去了【汤山老王】](https://www.youtube.com/watch?v=1OCHdW9CXUI) | 未分类 | 12:21 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_1OCHdW9CXUI.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_1OCHdW9CXUI.txt) |
 | [炒房变炒票？一纸房票，能救中国楼市吗？【汤山老王】](https://www.youtube.com/watch?v=7X_SwlG8fPE) | 未分类 | 11:18 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_7X_SwlG8fPE.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_7X_SwlG8fPE.txt) |
 | [《繁花》的时代，可以再来吗？【汤山老王】](https://www.youtube.com/watch?v=rtVc3xzk5cg) | 未分类 | 12:55 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_rtVc3xzk5cg.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_rtVc3xzk5cg.txt) |
-| [央行放水印钞，给了2024年中国楼市一丝曙光？【汤山老王】](https://www.youtube.com/watch?v=E9xVLECLP_M) | 未分类 | 14:14 | 待转写 | — | — |
+| [央行放水印钞，给了2024年中国楼市一丝曙光？【汤山老王】](https://www.youtube.com/watch?v=E9xVLECLP_M) | 未分类 | 14:14 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_E9xVLECLP_M.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_E9xVLECLP_M.txt) |
 | [行长坠亡，经营贷，雷声滚滚【汤山老王】](https://www.youtube.com/watch?v=X0uv87evuj0) | 未分类 | 13:26 | 待转写 | — | — |
 | [经济问题，根本不在经济本身，从阿根廷和日本说起【汤山老王】](https://www.youtube.com/watch?v=G_dbnnG6dBU) | 未分类 | 14:54 | 待转写 | — | — |
 | [存款利率会持续下降，解读中国的“利率双轨制”【汤山老王】](https://www.youtube.com/watch?v=yHdj6BwZv4c) | 未分类 | 16:53 | 待转写 | — | — |
