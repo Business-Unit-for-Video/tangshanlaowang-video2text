@@ -2,7 +2,7 @@
 
 来源：[YouTube 频道](https://www.youtube.com/@tangshanlaowang)。
 
-共 275 条：已转写 39，待转写 187，失败待处理 49，文件不完整 0。
+共 275 条：已转写 40，待转写 186，失败待处理 49，文件不完整 0。
 
 标题和播放列表分类取自 YouTube 视频清单；只有实际生成的文本才显示文档链接。
 
@@ -96,7 +96,7 @@
 | [房价为何看起来没跌很多？现在要不要买房？【汤山老王】](https://www.youtube.com/watch?v=TtsnYkofSH0) | 未分类 | 11:30 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_TtsnYkofSH0.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_TtsnYkofSH0.txt) |
 | [什么是新质生产力？【汤山老王】](https://www.youtube.com/watch?v=CbyxX1bPoAI) | 未分类 | 18:52 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_CbyxX1bPoAI.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_CbyxX1bPoAI.txt) |
 | [埃及经济危机，又一棵美国镰刀下的韭菜【汤山老王】](https://www.youtube.com/watch?v=I5UQBCqB0Hw) | 未分类 | 13:54 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_I5UQBCqB0Hw.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_I5UQBCqB0Hw.txt) |
-| [万科困局，中国楼市的最后一棵稻草？【汤山老王】](https://www.youtube.com/watch?v=-8_jJ_CuV4M) | 未分类 | 15:05 | 待转写 | — | — |
+| [万科困局，中国楼市的最后一棵稻草？【汤山老王】](https://www.youtube.com/watch?v=-8_jJ_CuV4M) | 未分类 | 15:05 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_-8_jJ_CuV4M.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_-8_jJ_CuV4M.txt) |
 | [放过民营经济吧！【汤山老王】](https://www.youtube.com/watch?v=6UvqE1-5eo8) | 未分类 | 14:32 | 待转写 | — | — |
 | [苹果放弃造车，和中国有什么关系？【汤山老王】](https://www.youtube.com/watch?v=6S3hhvVJkDo) | 未分类 | 10:20 | 待转写 | — | — |
 | [允许外资100%控股中国金融机构，是自主选择还是迫不得已？【汤山老王】](https://www.youtube.com/watch?v=grPHV2GeGA8) | 未分类 | 18:05 | 待转写 | — | — |
