@@ -2,7 +2,7 @@
 
 来源：[YouTube 频道](https://www.youtube.com/@tangshanlaowang)。
 
-共 275 条：已转写 42，待转写 184，失败待处理 49，文件不完整 0。
+共 275 条：已转写 43，待转写 183，失败待处理 49，文件不完整 0。
 
 标题和播放列表分类取自 YouTube 视频清单；只有实际生成的文本才显示文档链接。
 
@@ -99,7 +99,7 @@
 | [万科困局，中国楼市的最后一棵稻草？【汤山老王】](https://www.youtube.com/watch?v=-8_jJ_CuV4M) | 未分类 | 15:05 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_-8_jJ_CuV4M.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_-8_jJ_CuV4M.txt) |
 | [放过民营经济吧！【汤山老王】](https://www.youtube.com/watch?v=6UvqE1-5eo8) | 未分类 | 14:32 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_6UvqE1-5eo8.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_6UvqE1-5eo8.txt) |
 | [苹果放弃造车，和中国有什么关系？【汤山老王】](https://www.youtube.com/watch?v=6S3hhvVJkDo) | 未分类 | 10:20 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_6S3hhvVJkDo.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_6S3hhvVJkDo.txt) |
-| [允许外资100%控股中国金融机构，是自主选择还是迫不得已？【汤山老王】](https://www.youtube.com/watch?v=grPHV2GeGA8) | 未分类 | 18:05 | 待转写 | — | — |
+| [允许外资100%控股中国金融机构，是自主选择还是迫不得已？【汤山老王】](https://www.youtube.com/watch?v=grPHV2GeGA8) | 未分类 | 18:05 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_grPHV2GeGA8.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_grPHV2GeGA8.txt) |
 | [Sora令人工智能再掀高潮，中国会错过第四次工业革命吗？【汤山老王】](https://www.youtube.com/watch?v=aq42oB73d4Y) | 未分类 | 14:17 | 待转写 | — | — |
 | [贾玲，用身体与资本对赌？【汤山老王】](https://www.youtube.com/watch?v=4N3e4BocPys) | 未分类 | 11:26 | 待转写 | — | — |
 | [春节特别节目 \| 2023年经济大事件，债务周期与去杠杆【汤山老王】](https://www.youtube.com/watch?v=Xx78cjoga0o) | 未分类 | 23:39 | 待转写 | — | — |
