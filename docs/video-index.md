@@ -2,7 +2,7 @@
 
 来源：[YouTube 频道](https://www.youtube.com/@tangshanlaowang)。
 
-共 275 条：已转写 54，待转写 171，失败待处理 50，文件不完整 0。
+共 275 条：已转写 54，待转写 170，失败待处理 51，文件不完整 0。
 
 标题和播放列表分类取自 YouTube 视频清单；只有实际生成的文本才显示文档链接。
 
@@ -112,7 +112,7 @@
 | [存款利率会持续下降，解读中国的“利率双轨制”【汤山老王】](https://www.youtube.com/watch?v=yHdj6BwZv4c) | 未分类 | 16:53 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_yHdj6BwZv4c.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_yHdj6BwZv4c.txt) |
 | [2024年“先立后破”，怎么“立”，怎么“破”？【汤山老王】](https://www.youtube.com/watch?v=yfbM8Hmni3E) | 未分类 | 12:19 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_yfbM8Hmni3E.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_yfbM8Hmni3E.txt) |
 | [千年农业税，血泪消亡史【汤山老王】](https://www.youtube.com/watch?v=VPR_wzOvzrI) | 未分类 | 18:04 | 失败待处理 | — | — |
-| [祸起百亿赌局，万达卖子求生，王健林最后一战【汤山老王】](https://www.youtube.com/watch?v=9NiEUcuDnZ8) | 未分类 | 13:00 | 待转写 | — | — |
+| [祸起百亿赌局，万达卖子求生，王健林最后一战【汤山老王】](https://www.youtube.com/watch?v=9NiEUcuDnZ8) | 未分类 | 13:00 | 失败待处理 | — | — |
 | [消费降档，拼多多市值超越阿里巴巴【汤山老王】](https://www.youtube.com/watch?v=dkTsFsMp8LI) | 未分类 | 11:06 | 待转写 | — | — |
 | [恒大物业状告恒大集团，树倒猢狲散还是金蝉脱壳之计？【汤山老王】](https://www.youtube.com/watch?v=XtCDSzPCpn0) | 未分类 | 10:42 | 待转写 | — | — |
 | [中国需要基辛格，世界需要基辛格【汤山老王】](https://www.youtube.com/watch?v=qHi4JqtKgwk) | 未分类 | 13:57 | 待转写 | — | — |
