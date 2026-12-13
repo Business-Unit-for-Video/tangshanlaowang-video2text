@@ -2,7 +2,7 @@
 
 来源：[YouTube 频道](https://www.youtube.com/@tangshanlaowang)。
 
-共 275 条：已转写 54，待转写 170，失败待处理 51，文件不完整 0。
+共 279 条：已转写 54，待转写 173，失败待处理 52，文件不完整 0。
 
 标题和播放列表分类取自 YouTube 视频清单；只有实际生成的文本才显示文档链接。
 
@@ -113,7 +113,7 @@
 | [2024年“先立后破”，怎么“立”，怎么“破”？【汤山老王】](https://www.youtube.com/watch?v=yfbM8Hmni3E) | 未分类 | 12:19 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/plain/tangshanlaowang_yfbM8Hmni3E.txt) | [打开](https://github.com/Business-Unit-for-Video/tangshanlaowang-video2text/blob/main/youtube_channels/tangshanlaowang/with_timestamps/tangshanlaowang_yfbM8Hmni3E.txt) |
 | [千年农业税，血泪消亡史【汤山老王】](https://www.youtube.com/watch?v=VPR_wzOvzrI) | 未分类 | 18:04 | 失败待处理 | — | — |
 | [祸起百亿赌局，万达卖子求生，王健林最后一战【汤山老王】](https://www.youtube.com/watch?v=9NiEUcuDnZ8) | 未分类 | 13:00 | 失败待处理 | — | — |
-| [消费降档，拼多多市值超越阿里巴巴【汤山老王】](https://www.youtube.com/watch?v=dkTsFsMp8LI) | 未分类 | 11:06 | 待转写 | — | — |
+| [消费降档，拼多多市值超越阿里巴巴【汤山老王】](https://www.youtube.com/watch?v=dkTsFsMp8LI) | 未分类 | 11:06 | 失败待处理 | — | — |
 | [恒大物业状告恒大集团，树倒猢狲散还是金蝉脱壳之计？【汤山老王】](https://www.youtube.com/watch?v=XtCDSzPCpn0) | 未分类 | 10:42 | 待转写 | — | — |
 | [中国需要基辛格，世界需要基辛格【汤山老王】](https://www.youtube.com/watch?v=qHi4JqtKgwk) | 未分类 | 13:57 | 待转写 | — | — |
 | [中植系事件的背后，是乱象丛生的金融市场【汤山老王】](https://www.youtube.com/watch?v=UrPzComvOj8) | 未分类 | 13:17 | 待转写 | — | — |
@@ -282,4 +282,8 @@
 | [以韩国为鉴，看懂高层为何急于对校外培训一刀切【汤山老王】](https://www.youtube.com/watch?v=z7XOJ8UxSsM) | 未分类 | 17:22 | 待转写 | — | — |
 | [教育医疗遭重锤后，轮到房子了！保障性租赁住房上升至国家战略【汤山老王】](https://www.youtube.com/watch?v=CHPKYdr9cDc) | 未分类 | 12:48 | 待转写 | — | — |
 | [美国通胀和中国房价的秘密，藏在费雪公式！楼市泡沫是怎么来的？【汤山老王】](https://www.youtube.com/watch?v=j8Qm98HNWAY) | 未分类 | 11:15 | 待转写 | — | — |
+| [不调整资源分配，反内卷从何谈起？｜汤山老王 #Shorts](https://www.youtube.com/watch?v=L_d7YSvdnjM) | 未分类 | 未知 | 待转写 | — | — |
+| [为什么高考越来越改不了普通人的命运了？改变命运的是经济周期 #Shorts](https://www.youtube.com/watch?v=XgN-BnbC1Fo) | 未分类 | 未知 | 待转写 | — | — |
+| [被大学生打掉的新生儿：一千万大学生嫌多，一千万新生儿嫌少 #Shorts](https://www.youtube.com/watch?v=u0Dd70Sypg4) | 未分类 | 未知 | 待转写 | — | — |
+| [财富幻觉的崩塌：那不叫消费升级，花的是房价涨出来的底气 #Shorts](https://www.youtube.com/watch?v=AsgxNI6Tu7Y) | 未分类 | 未知 | 待转写 | — | — |
 | [GDP低于预期，不一定是坏事 #经济 #汤山老王](https://www.youtube.com/watch?v=FhzSqIWam9A) | 未分类 | 未知 | 待转写 | — | — |

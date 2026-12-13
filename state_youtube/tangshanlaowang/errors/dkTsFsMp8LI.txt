@@ -1,0 +1,6 @@
+video_id: dkTsFsMp8LI
+title: 消费降档，拼多多市值超越阿里巴巴【汤山老王】
+url: https://www.youtube.com/watch?v=dkTsFsMp8LI
+tab: videos
+time: 2026-12-13 07:38:29
+error: CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '--match-filter', 'availability = public & !is_live & !is_upcoming', '--socket-timeout', '30', '--retries', '2', '--fragment-retries', '2', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/tangshanlaowang/dkTsFsMp8LI.%(ext)s', 'https://www.youtube.com/watch?v=dkTsFsMp8LI'])
