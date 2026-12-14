@@ -1,15 +1,15 @@
 {
   "status": "finished_with_errors",
-  "note": "CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '--match-filter', 'availability = public & !is_live & !is_upcoming', '--socket-timeout', '30', '--retries', '2', '--fragment-retries', '2', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/tangshanlaowang/dkTsFsMp8LI.%(ext)s', 'https://www.youtube.com/watch?v=dkTsFsMp8LI'])",
+  "note": "CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '--match-filter', 'availability = public & !is_live & !is_upcoming', '--socket-timeout', '30', '--retries', '2', '--fragment-retries', '2', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/tangshanlaowang/XtCDSzPCpn0.%(ext)s', 'https://www.youtube.com/watch?v=XtCDSzPCpn0'])",
   "destination": "tangshanlaowang",
   "channel_url": "https://www.youtube.com/@tangshanlaowang",
   "include_members": false,
   "queue_total": 279,
-  "queue_index": 106,
-  "updated_at": 1797147509,
-  "updated_at_readable": "2026-12-13 07:38:29",
-  "current_video_id": "dkTsFsMp8LI",
-  "current_title": "消费降档，拼多多市值超越阿里巴巴【汤山老王】",
-  "current_url": "https://www.youtube.com/watch?v=dkTsFsMp8LI",
+  "queue_index": 107,
+  "updated_at": 1797213651,
+  "updated_at_readable": "2026-12-14 02:00:51",
+  "current_video_id": "XtCDSzPCpn0",
+  "current_title": "恒大物业状告恒大集团，树倒猢狲散还是金蝉脱壳之计？【汤山老王】",
+  "current_url": "https://www.youtube.com/watch?v=XtCDSzPCpn0",
   "current_tab": "videos"
 }

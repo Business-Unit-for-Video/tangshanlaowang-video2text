@@ -1,0 +1,6 @@
+video_id: XtCDSzPCpn0
+title: 恒大物业状告恒大集团，树倒猢狲散还是金蝉脱壳之计？【汤山老王】
+url: https://www.youtube.com/watch?v=XtCDSzPCpn0
+tab: videos
+time: 2026-12-14 02:00:51
+error: CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '--match-filter', 'availability = public & !is_live & !is_upcoming', '--socket-timeout', '30', '--retries', '2', '--fragment-retries', '2', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/tangshanlaowang/XtCDSzPCpn0.%(ext)s', 'https://www.youtube.com/watch?v=XtCDSzPCpn0'])
