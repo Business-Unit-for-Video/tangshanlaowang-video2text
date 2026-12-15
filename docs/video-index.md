@@ -2,7 +2,7 @@
 
 来源：[YouTube 频道](https://www.youtube.com/@tangshanlaowang)。
 
-共 279 条：已转写 54，待转写 171，失败待处理 54，文件不完整 0。
+共 279 条：已转写 54，待转写 170，失败待处理 55，文件不完整 0。
 
 标题和播放列表分类取自 YouTube 视频清单；只有实际生成的文本才显示文档链接。
 
@@ -116,7 +116,7 @@
 | [消费降档，拼多多市值超越阿里巴巴【汤山老王】](https://www.youtube.com/watch?v=dkTsFsMp8LI) | 未分类 | 11:06 | 失败待处理 | — | — |
 | [恒大物业状告恒大集团，树倒猢狲散还是金蝉脱壳之计？【汤山老王】](https://www.youtube.com/watch?v=XtCDSzPCpn0) | 未分类 | 10:42 | 失败待处理 | — | — |
 | [中国需要基辛格，世界需要基辛格【汤山老王】](https://www.youtube.com/watch?v=qHi4JqtKgwk) | 未分类 | 13:57 | 失败待处理 | — | — |
-| [中植系事件的背后，是乱象丛生的金融市场【汤山老王】](https://www.youtube.com/watch?v=UrPzComvOj8) | 未分类 | 13:17 | 待转写 | — | — |
+| [中植系事件的背后，是乱象丛生的金融市场【汤山老王】](https://www.youtube.com/watch?v=UrPzComvOj8) | 未分类 | 13:17 | 失败待处理 | — | — |
 | [“烂尾楼”和“保交楼”，难点在哪里？【汤山老王】](https://www.youtube.com/watch?v=qjoGD582nUQ) | 未分类 | 15:27 | 待转写 | — | — |
 | [美国加息接近尾声，全球流动性拐点到来，中国经济要复苏了？【汤山老王】](https://www.youtube.com/watch?v=P6gJxrSTV2c) | 未分类 | 14:25 | 待转写 | — | — |
 | [一场决定人类科技发展方向的内斗【汤山老王】](https://www.youtube.com/watch?v=NWna8hqBt1Q) | 未分类 | 14:21 | 待转写 | — | — |
